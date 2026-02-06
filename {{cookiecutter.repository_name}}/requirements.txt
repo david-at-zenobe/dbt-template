@@ -1,0 +1,3 @@
+dbt-core==1.8.*
+dbt-glue==1.8.*
+dbt-spark[session]==1.8.*

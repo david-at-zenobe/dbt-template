@@ -1,0 +1,10 @@
+{
+  "repository_name": "my-dbt-project",
+  "service_name": "my-dbt-project",
+  "project": "my-project",
+  "team_function": "data-engineering",
+  "team_name": "data-platform",
+  "maintainer": "team@example.com",
+  "product": "data-platform",
+  "aws_region": "eu-west-1"
+}
